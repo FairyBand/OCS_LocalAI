@@ -1,0 +1,16 @@
+{
+  "name": "ocs-lmstudio-adapter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local OCS answerer adapter powered by LM Studio.",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "dev": "node --watch src/server.mjs",
+    "print-config": "node src/server.mjs --print-config",
+    "check-lmstudio": "node src/server.mjs --check-lmstudio"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
